@@ -129,10 +129,8 @@ execute - uv run macro_main.py
 
 ## Known Limitations (it's a 48-hour hackathon build)
 
-- Macro recommendations are still prompt-based on aggregated data (works but can be brittle)
 - No authentication / rate limiting missing
 - Prompt engineering could use guardrails / caching
-- Only laptops are fully implemented and seeded
 - No frontend
 
 ---
